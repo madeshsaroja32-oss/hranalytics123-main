@@ -4,7 +4,7 @@ A modern and responsive HR Analytics Website designed to analyze employee data, 
 
 ## 🌐 Live Application
 
-**Live Website:** https://hranalytics123.vercel.app
+**Live Website:** https://hranalytics123-main.vercel.app/
 
 ## ✨ Features
 
